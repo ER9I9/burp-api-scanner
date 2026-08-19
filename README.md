@@ -17,7 +17,7 @@ REQUIREMENTS
 
 The project requires:
 
-- Burp Suite Professional
+- Burp Suite Professional Downloaded from xiv3r/Burpsuite-Professional on github
 - Java
 - Python 3
 - curl
@@ -87,10 +87,6 @@ Example:
 
     bash burp/start_burp.sh projects/test.burp
 
-Or:
-
-    bash burp/start_burp.sh /opt/burp-api-scanner/projects/test.burp
-
 
 --------------------------------------------------
 3. VERIFY THE BURP API
@@ -114,7 +110,7 @@ MODE 1 - NORMAL SCAN
 
 This uses the current/default Burp configuration.
 
-    cd /opt/burp-api-scanner
+    cd /burp-api-scanner
 
     bash burp/start_burp.sh new
 
@@ -243,7 +239,7 @@ Stop the process using its PID:
 RECOMMENDED NORMAL WORKFLOW
 --------------------------------------------------
 
-    cd /opt/burp-api-scanner
+    cd burp-api-scanner
 
     bash burp/start_burp.sh new
 
@@ -336,14 +332,3 @@ Check current project:
     cat logs/current_project.txt
 
 
---------------------------------------------------
-IMPORTANT
---------------------------------------------------
-
-Always verify the target and Burp scope before running an automated
-scan.
-
-Do not store passwords, API keys, session tokens, or other sensitive
-credentials inside configuration files or source control.
-
-Use this project only against systems you are authorized to test.
