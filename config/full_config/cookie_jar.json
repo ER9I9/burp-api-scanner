@@ -1,0 +1,15 @@
+{
+    "project_options":{
+        "sessions":{
+            "cookie_jar":{
+                "monitor_burp_ai":false,
+                "monitor_extender":false,
+                "monitor_intruder":false,
+                "monitor_proxy":true,
+                "monitor_repeater":false,
+                "monitor_scanner":true,
+                "monitor_sequencer":false
+            }
+        }
+    }
+}

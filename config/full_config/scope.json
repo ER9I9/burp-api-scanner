@@ -1,0 +1,10 @@
+{
+    "scope":{
+        "include":[
+            {
+                "rule":".*"
+            }
+        ],
+        "exclude":[]
+    }
+}

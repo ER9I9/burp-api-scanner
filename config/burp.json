@@ -1,0 +1,27 @@
+{
+    "burp": {
+        "api_url": "http://127.0.0.1:1337/v0.1",
+        "token": "PBUpZmVsPYy6JUdWmJ90phzxUylCilSR"
+    },
+
+    "scan": {
+        "active_scan": true,
+        "passive_scan": true,
+        "crawl": true,
+        "issue_events": 100,
+        "wait_time": 10
+    },
+
+    "scope": {
+        "enabled": true,
+        "include": [],
+        "exclude": []
+    },
+
+    "reports": {
+        "directory": "reports",
+        "format": [
+            "json"
+        ]
+    }
+}

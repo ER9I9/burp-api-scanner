@@ -1,0 +1,558 @@
+{
+    "scan_metrics": {
+        "current_url": "",
+        "crawl_requests_made": 12,
+        "crawl_network_errors": 0,
+        "crawl_unique_locations_visited": 3,
+        "crawl_requests_queued": 0,
+        "audit_queue_items_completed": 5,
+        "audit_queue_items_waiting": 0,
+        "audit_requests_made": 3130,
+        "audit_network_errors": 0,
+        "issue_events": 7,
+        "crawl_and_audit_caption": "Scanning",
+        "crawl_and_audit_progress": 100,
+        "total_elapsed_time": 19,
+        "login_count": 0,
+        "login_skipped_count": 0
+    },
+    "issue_events": [
+        {
+            "id": "0",
+            "type": "issue_found",
+            "issue": {
+                "name": "Robots.txt file",
+                "type_index": 6292992,
+                "serial_number": "4350761260356944896",
+                "origin": "http://127.0.0.1:4280",
+                "path": "/robots.txt",
+                "severity": "info",
+                "confidence": "certain",
+                "description": "The web server contains a robots.txt file.",
+                "issue_background": "<p>The file robots.txt is used to give instructions to web robots, such as search engine crawlers, about locations within the web site that robots are allowed, or not allowed, to crawl and index.</p>\n<p>The presence of the robots.txt does not in itself present any kind of security vulnerability. However, it is often used to identify restricted or private areas of a site's contents. The information in the file may therefore help an attacker to map out the site's contents, especially if some of the locations identified are not linked from elsewhere in the site. If the application relies on robots.txt to protect access to these areas, and does not enforce proper access control over them, then this presents a serious vulnerability.</p>",
+                "remediation_background": "<p>The robots.txt file is not itself a security threat, and its correct use can represent good practice for non-security reasons. You should not assume that all web robots will honor the file's instructions. Rather, assume that attackers will pay close attention to any locations identified in the file. Do not rely on robots.txt to provide any kind of protection over unauthorized access.</p>",
+                "caption": "/robots.txt",
+                "evidence": [
+                    {
+                        "type": "FirstOrderEvidence",
+                        "detail": {
+                            "band_flags": [
+                                "in_band"
+                            ]
+                        },
+                        "request_response": {
+                            "url": "http://127.0.0.1:4280/robots.txt",
+                            "request": [
+                                {
+                                    "type": "DataSegment",
+                                    "data": "R0VUIA==",
+                                    "length": 4
+                                },
+                                {
+                                    "type": "HighlightSegment",
+                                    "data": "L3JvYm90cy50eHQ=",
+                                    "length": 11
+                                },
+                                {
+                                    "type": "DataSegment",
+                                    "data": "IEhUVFAvMS4xDQpIb3N0OiAxMjcuMC4wLjE6NDI4MA0KQ2FjaGUtQ29udHJvbDogbWF4LWFnZT0wDQpTZWMtQ2gtVWE6ICJHb29nbGUgQ2hyb21lIjt2PSIxNDYiLCAiTm90PUE/QnJhbmQiO3Y9IjgiLCAiQ2hyb21pdW0iO3Y9IjE0NiINClNlYy1DaC1VYS1Nb2JpbGU6ID8wDQpTZWMtQ2gtVWEtUGxhdGZvcm06ICJMaW51eCINCkFjY2VwdC1MYW5ndWFnZTogZW4tVVM7cT0wLjksZW47cT0wLjgNClVzZXItQWdlbnQ6IE1vemlsbGEvNS4wIChYMTE7IExpbnV4IHg4Nl82NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzE0Ni4wLjAuMCBTYWZhcmkvNTM3LjM2DQpBY2NlcHQ6IHRleHQvaHRtbCxhcHBsaWNhdGlvbi94aHRtbCt4bWwsYXBwbGljYXRpb24veG1sO3E9MC45LGltYWdlL2F2aWYsaW1hZ2Uvd2VicCxpbWFnZS9hcG5nLCovKjtxPTAuOCxhcHBsaWNhdGlvbi9zaWduZWQtZXhjaGFuZ2U7dj1iMztxPTAuNw0KU2VjLUZldGNoLVNpdGU6IG5vbmUNClNlYy1GZXRjaC1Nb2RlOiBuYXZpZ2F0ZQ0KU2VjLUZldGNoLVVzZXI6ID8xDQpTZWMtRmV0Y2gtRGVzdDogZG9jdW1lbnQNCkFjY2VwdC1FbmNvZGluZzogZ3ppcCwgZGVmbGF0ZSwgYnINCkNvbm5lY3Rpb246IGNsb3NlDQoNCg==",
+                                    "length": 637
+                                }
+                            ],
+                            "response": [
+                                {
+                                    "type": "DataSegment",
+                                    "data": "SFRUUC8xLjEgMjAwIE9LDQpEYXRlOiBXZWQsIDA1IEF1ZyAyMDI2IDEzOjMyOjIxIEdNVA0KU2VydmVyOiBBcGFjaGUvMi40LjY3IChEZWJpYW4pDQpMYXN0LU1vZGlmaWVkOiBTYXQsIDMwIE1heSAyMDI2IDEwOjEzOjI1IEdNVA0KRVRhZzogIjE5LTY1MzA2MzYzYWRiNDAiDQpBY2NlcHQtUmFuZ2VzOiBieXRlcw0KQ29udGVudC1MZW5ndGg6IDI1DQpDb25uZWN0aW9uOiBjbG9zZQ0KQ29udGVudC1UeXBlOiB0ZXh0L3BsYWluDQoNClVzZXItYWdlbnQ6ICoKRGlzYWxsb3c6IC8=",
+                                    "length": 272
+                                }
+                            ],
+                            "was_redirect_followed": false,
+                            "request_time": "1785936741860"
+                        }
+                    }
+                ],
+                "internal_data": "eyJmbGFncyI6MCwidmFyaWFudCI6MCwiaXNzdWVfZGV0YWlsc19tYXAiOnt9fQ=="
+            }
+        },
+        {
+            "id": "1",
+            "type": "issue_found",
+            "issue": {
+                "name": "Unencrypted communications",
+                "type_index": 16777728,
+                "serial_number": "1167944936299792384",
+                "origin": "http://127.0.0.1:4280",
+                "path": "/",
+                "severity": "low",
+                "confidence": "certain",
+                "issue_background": "<p>The application allows users to connect to it over unencrypted connections. An attacker suitably positioned to view a legitimate user's network traffic could record and monitor their interactions with the application and obtain any information the user supplies. Furthermore, an attacker able to modify traffic could use the application as a platform for attacks against its users and third-party websites. Unencrypted connections have been exploited by ISPs and governments to track users, and to inject adverts and malicious JavaScript. Due to these concerns, web browser vendors are planning to visually flag unencrypted connections as hazardous.</p><p>To exploit this vulnerability, an attacker must be suitably positioned to eavesdrop on the victim's network traffic. This scenario typically occurs when a client communicates with the server over an insecure connection such as public Wi-Fi, or a corporate or home network that is shared with a compromised computer. Common defenses such as switched networks are not sufficient to prevent this. An attacker situated in the user's ISP or the application's hosting infrastructure could also perform this attack. Note that an advanced adversary could potentially target any connection made over the Internet's core infrastructure.</p><p>Please note that using a mixture of encrypted and unencrypted communications is an ineffective defense against active attackers, because they can easily remove references to encrypted resources when these references are transmitted over an unencrypted connection.</p>",
+                "remediation_background": "<p>Applications should use transport-level encryption (SSL/TLS) to protect all communications passing between the client and the server. The Strict-Transport-Security HTTP header should be used to ensure that clients refuse to access the server over an insecure connection.</p>",
+                "caption": "/",
+                "evidence": [],
+                "internal_data": "eyJmbGFncyI6MCwidmFyaWFudCI6MCwiaXNzdWVfZGV0YWlsc19tYXAiOnt9fQ=="
+            }
+        },
+        {
+            "id": "2",
+            "type": "issue_found",
+            "issue": {
+                "name": "Duplicate cookies set",
+                "type_index": 4196864,
+                "serial_number": "5767016506253897728",
+                "origin": "http://127.0.0.1:4280",
+                "path": "/",
+                "severity": "info",
+                "confidence": "certain",
+                "description": "The application attempted to set the following cookie to multiple values:<ul><li><b>PHPSESSID</b></li></ul>",
+                "issue_background": "<p>The response contains two or more Set-Cookie headers that attempt to set the same cookie to different values. Browsers will only accept one of these values, typically the value in the last header. The presence of the duplicate headers may indicate a programming error.</p>",
+                "caption": "/",
+                "evidence": [
+                    {
+                        "type": "InformationListEvidence",
+                        "request_response": {
+                            "url": "http://127.0.0.1:4280/",
+                            "request": [
+                                {
+                                    "type": "DataSegment",
+                                    "data": "R0VUIC8gSFRUUC8xLjENCkhvc3Q6IDEyNy4wLjAuMTo0MjgwDQpDYWNoZS1Db250cm9sOiBtYXgtYWdlPTANClNlYy1DaC1VYTogIkdvb2dsZSBDaHJvbWUiO3Y9IjE0NiIsICJOb3Q9QT9CcmFuZCI7dj0iOCIsICJDaHJvbWl1bSI7dj0iMTQ2Ig0KU2VjLUNoLVVhLU1vYmlsZTogPzANClNlYy1DaC1VYS1QbGF0Zm9ybTogIkxpbnV4Ig0KQWNjZXB0LUxhbmd1YWdlOiBlbi1VUztxPTAuOSxlbjtxPTAuOA0KVXNlci1BZ2VudDogTW96aWxsYS81LjAgKFgxMTsgTGludXggeDg2XzY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTQ2LjAuMC4wIFNhZmFyaS81MzcuMzYNCkFjY2VwdDogdGV4dC9odG1sLGFwcGxpY2F0aW9uL3hodG1sK3htbCxhcHBsaWNhdGlvbi94bWw7cT0wLjksaW1hZ2UvYXZpZixpbWFnZS93ZWJwLGltYWdlL2FwbmcsKi8qO3E9MC44LGFwcGxpY2F0aW9uL3NpZ25lZC1leGNoYW5nZTt2PWIzO3E9MC43DQpTZWMtRmV0Y2gtU2l0ZTogbm9uZQ0KU2VjLUZldGNoLU1vZGU6IG5hdmlnYXRlDQpTZWMtRmV0Y2gtVXNlcjogPzENClNlYy1GZXRjaC1EZXN0OiBkb2N1bWVudA0KQWNjZXB0LUVuY29kaW5nOiBnemlwLCBkZWZsYXRlLCBicg0KQ29ubmVjdGlvbjogY2xvc2UNCg0K",
+                                    "length": 642
+                                }
+                            ],
+                            "response": [
+                                {
+                                    "type": "DataSegment",
+                                    "data": "SFRUUC8xLjEgMzAyIEZvdW5kDQpEYXRlOiBXZWQsIDA1IEF1ZyAyMDI2IDEzOjMyOjIxIEdNVA0KU2VydmVyOiBBcGFjaGUvMi40LjY3IChEZWJpYW4pDQpYLVBvd2VyZWQtQnk6IFBIUC84LjUuNg0KU2V0LUNvb2tpZTogc2VjdXJpdHk9aW1wb3NzaWJsZTsgcGF0aD0vOyBIdHRwT25seQ0K",
+                                    "length": 165
+                                },
+                                {
+                                    "type": "HighlightSegment",
+                                    "data": "U2V0LUNvb2tpZTogUEhQU0VTU0lEPTZjNWVhYWU4OWQwNzhmNDIwZTUxYWU5NTdiYjEwYTUzOyBleHBpcmVzPVRodSwgMDYgQXVnIDIwMjYgMTM6MzI6MjEgR01UOyBNYXgtQWdlPTg2NDAwOyBwYXRoPS87IGRvbWFpbj0xMjcuMC4wLjE7IEh0dHBPbmx5OyBTYW1lU2l0ZT1TdHJpY3Q=",
+                                    "length": 161
+                                },
+                                {
+                                    "type": "DataSegment",
+                                    "data": "DQpFeHBpcmVzOiBUaHUsIDE5IE5vdiAxOTgxIDA4OjUyOjAwIEdNVA0KQ2FjaGUtQ29udHJvbDogbm8tc3RvcmUsIG5vLWNhY2hlLCBtdXN0LXJldmFsaWRhdGUNClByYWdtYTogbm8tY2FjaGUNCg==",
+                                    "length": 112
+                                },
+                                {
+                                    "type": "HighlightSegment",
+                                    "data": "U2V0LUNvb2tpZTogUEhQU0VTU0lEPWM2MjQ2YzlkNWY4ZThiOGY5ZDM0MDU0OTM0Y2EzNmNlOyBleHBpcmVzPVRodSwgMDYgQXVnIDIwMjYgMTM6MzI6MjEgR01UOyBNYXgtQWdlPTg2NDAwOyBwYXRoPS87IGRvbWFpbj0xMjcuMC4wLjE7IEh0dHBPbmx5OyBTYW1lU2l0ZT1TdHJpY3Q=",
+                                    "length": 161
+                                },
+                                {
+                                    "type": "DataSegment",
+                                    "data": "DQpMb2NhdGlvbjogbG9naW4ucGhwDQpDb250ZW50LUxlbmd0aDogMA0KQ29ubmVjdGlvbjogY2xvc2UNCkNvbnRlbnQtVHlwZTogdGV4dC9odG1sOyBjaGFyc2V0PVVURi04DQoNCg==",
+                                    "length": 103
+                                }
+                            ],
+                            "was_redirect_followed": false,
+                            "request_time": "1785936743140"
+                        },
+                        "information_items": [
+                            "PHPSESSID"
+                        ]
+                    }
+                ],
+                "internal_data": "eyJmbGFncyI6MCwidmFyaWFudCI6MCwiaXNzdWVfZGV0YWlsc19tYXAiOnsiNDgiOiJQSFBTRVNTSUQifX0="
+            }
+        },
+        {
+            "id": "3",
+            "type": "issue_found",
+            "issue": {
+                "name": "Frameable response (potential Clickjacking)",
+                "type_index": 5245344,
+                "serial_number": "871041254909824000",
+                "origin": "http://127.0.0.1:4280",
+                "path": "/login.php",
+                "severity": "info",
+                "confidence": "firm",
+                "issue_background": "<p>If a page fails to set an appropriate X-Frame-Options or Content-Security-Policy HTTP header, it might be possible for a page controlled by an attacker to load it within an iframe. This may enable a clickjacking attack, in which the attacker's page overlays the target application's interface with a different interface provided by the attacker. By inducing victim users to perform actions such as mouse clicks and keystrokes, the attacker can cause them to unwittingly carry out actions within the application that is being targeted. This technique allows the attacker to circumvent defenses against cross-site request forgery, and may result in unauthorized actions.</p>\n<p>Note that some applications attempt to prevent these attacks from within the HTML page itself, using \"framebusting\" code. However, this type of defense is normally ineffective and can usually be circumvented by a skilled attacker.</p>\n<p>You should determine whether any functions accessible within frameable pages can be used by application users to perform any sensitive actions within the application. </p>",
+                "remediation_background": "<p>To effectively prevent framing attacks, the application should return a response header with the name <b>X-Frame-Options</b> and the value <b>DENY</b> to prevent framing altogether, or the value <b>SAMEORIGIN</b> to allow framing only by pages on the same origin as the response itself. Note that the SAMEORIGIN header can be partially bypassed if the application itself can be made to frame untrusted websites.</p>",
+                "caption": "/login.php",
+                "evidence": [
+                    {
+                        "type": "FirstOrderEvidence",
+                        "detail": {
+                            "band_flags": [
+                                "in_band"
+                            ]
+                        },
+                        "request_response": {
+                            "url": "http://127.0.0.1:4280/login.php",
+                            "request": [
+                                {
+                                    "type": "DataSegment",
+                                    "data": "R0VUIC9sb2dpbi5waHAgSFRUUC8xLjENCkhvc3Q6IDEyNy4wLjAuMTo0MjgwDQpDYWNoZS1Db250cm9sOiBtYXgtYWdlPTANClNlYy1DaC1VYTogIkdvb2dsZSBDaHJvbWUiO3Y9IjE0NiIsICJOb3Q9QT9CcmFuZCI7dj0iOCIsICJDaHJvbWl1bSI7dj0iMTQ2Ig0KU2VjLUNoLVVhLU1vYmlsZTogPzANClNlYy1DaC1VYS1QbGF0Zm9ybTogIkxpbnV4Ig0KQWNjZXB0LUxhbmd1YWdlOiBlbi1VUztxPTAuOSxlbjtxPTAuOA0KVXNlci1BZ2VudDogTW96aWxsYS81LjAgKFgxMTsgTGludXggeDg2XzY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTQ2LjAuMC4wIFNhZmFyaS81MzcuMzYNCkFjY2VwdDogdGV4dC9odG1sLGFwcGxpY2F0aW9uL3hodG1sK3htbCxhcHBsaWNhdGlvbi94bWw7cT0wLjksaW1hZ2UvYXZpZixpbWFnZS93ZWJwLGltYWdlL2FwbmcsKi8qO3E9MC44LGFwcGxpY2F0aW9uL3NpZ25lZC1leGNoYW5nZTt2PWIzO3E9MC43DQpTZWMtRmV0Y2gtU2l0ZTogbm9uZQ0KU2VjLUZldGNoLU1vZGU6IG5hdmlnYXRlDQpTZWMtRmV0Y2gtVXNlcjogPzENClNlYy1GZXRjaC1EZXN0OiBkb2N1bWVudA0KQWNjZXB0LUVuY29kaW5nOiBnemlwLCBkZWZsYXRlLCBicg0KQ29ubmVjdGlvbjogY2xvc2UNCkNvb2tpZTogc2VjdXJpdHk9aW1wb3NzaWJsZTsgUEhQU0VTU0lEPWM2MjQ2YzlkNWY4ZThiOGY5ZDM0MDU0OTM0Y2EzNmNlDQpSZWZlcmVyOiBodHRwOi8vMTI3LjAuMC4xOjQyODAvDQoNCg==",
+                                    "length": 757
+                                }
+                            ],
+                            "response": [
+                                {
+                                    "type": "DataSegment",
+                                    "data": "SFRUUC8xLjEgMjAwIE9LDQpEYXRlOiBXZWQsIDA1IEF1ZyAyMDI2IDEzOjMyOjIxIEdNVA0KU2VydmVyOiBBcGFjaGUvMi40LjY3IChEZWJpYW4pDQpYLVBvd2VyZWQtQnk6IFBIUC84LjUuNg0KRXhwaXJlczogVHVlLCAyMyBKdW4gMjAwOSAxMjowMDowMCBHTVQNCkNhY2hlLUNvbnRyb2w6IG5vLWNhY2hlLCBtdXN0LXJldmFsaWRhdGUNClByYWdtYTogbm8tY2FjaGUNClZhcnk6IEFjY2VwdC1FbmNvZGluZw0KQ29udGVudC1MZW5ndGg6IDEzNDINCkNvbm5lY3Rpb246IGNsb3NlDQpDb250ZW50LVR5cGU6IHRleHQvaHRtbDtjaGFyc2V0PXV0Zi04DQoNCjwhRE9DVFlQRSBodG1sPg0KDQo8aHRtbCBsYW5nPSJlbi1HQiI+DQoNCgk8aGVhZD4NCg0KCQk8bWV0YSBodHRwLWVxdWl2PSJDb250ZW50LVR5cGUiIGNvbnRlbnQ9InRleHQvaHRtbDsgY2hhcnNldD1VVEYtOCIgLz4NCg0KCQk8dGl0bGU+TG9naW4gOjogRGFtbiBWdWxuZXJhYmxlIFdlYiBBcHBsaWNhdGlvbiAoRFZXQSk8L3RpdGxlPg0KDQoJCTxs",
+                                    "length": 516
+                                },
+                                {
+                                    "type": "SnipSegment",
+                                    "length": 1142
+                                }
+                            ],
+                            "was_redirect_followed": false,
+                            "request_time": "1785936742846"
+                        }
+                    }
+                ],
+                "internal_data": "eyJmbGFncyI6MCwidmFyaWFudCI6MCwiaXNzdWVfZGV0YWlsc19tYXAiOnt9fQ=="
+            }
+        },
+        {
+            "id": "4",
+            "type": "issue_found",
+            "issue": {
+                "name": "Cleartext submission of password",
+                "type_index": 3145984,
+                "serial_number": "4126347016231582720",
+                "origin": "http://127.0.0.1:4280",
+                "path": "/login.php",
+                "severity": "high",
+                "confidence": "certain",
+                "description": "The page contains a form with the following action URL, which is submitted over clear-text HTTP:<ul><li>http://127.0.0.1:4280/login.php</li></ul>The form contains the following password field:<ul><li>password</li></ul>",
+                "issue_background": "<p>Some applications transmit passwords over unencrypted connections, making them vulnerable to interception. To exploit this vulnerability, an attacker must be suitably positioned to eavesdrop on the victim's network traffic. This scenario typically occurs when a client communicates with the server over an insecure connection such as public Wi-Fi, or a corporate or home network that is shared with a compromised computer. Common defenses such as switched networks are not sufficient to prevent this. An attacker situated in the user's ISP or the application's hosting infrastructure could also perform this attack. Note that an advanced adversary could potentially target any connection made over the Internet's core infrastructure.</p>\n<p>Vulnerabilities that result in the disclosure of users' passwords can result in compromises that are extremely difficult to investigate due to obscured audit trails. Even if the application itself only handles non-sensitive information, exposing passwords puts users who have re-used their password elsewhere at risk.</p>",
+                "remediation_background": "<p>Applications should use transport-level encryption (SSL or TLS) to protect all sensitive communications passing between the client and the server. Communications that should be protected include the login mechanism and related functionality, and any functions where sensitive data can be accessed or privileged actions can be performed. These areas should employ their own session handling mechanism, and the session tokens used should never be transmitted over unencrypted communications. If HTTP cookies are used for transmitting session tokens, then the secure flag should be set to prevent transmission over clear-text HTTP.</p>",
+                "caption": "/login.php",
+                "evidence": [
+                    {
+                        "type": "FirstOrderEvidence",
+                        "detail": {
+                            "band_flags": [
+                                "in_band"
+                            ]
+                        },
+                        "request_response": {
+                            "url": "http://127.0.0.1:4280/login.php",
+                            "request": [
+                                {
+                                    "type": "DataSegment",
+                                    "data": "R0VUIC9sb2dpbi5waHAgSFRUUC8xLjENCkhvc3Q6IDEyNy4wLjAuMTo0MjgwDQpDYWNoZS1Db250cm9sOiBtYXgtYWdlPTANClNlYy1DaC1VYTogIkdvb2dsZSBDaHJvbWUiO3Y9IjE0NiIsICJOb3Q9QT9CcmFuZCI7dj0iOCIsICJDaHJvbWl1bSI7dj0iMTQ2Ig0KU2VjLUNoLVVhLU1vYmlsZTogPzANClNlYy1DaC1VYS1QbGF0Zm9ybTogIkxpbnV4Ig0KQWNjZXB0LUxhbmd1YWdlOiBlbi1VUztxPTAuOSxlbjtxPTAuOA0KVXNlci1BZ2VudDogTW96aWxsYS81LjAgKFgxMTsgTGludXggeDg2XzY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTQ2LjAuMC4wIFNhZmFyaS81MzcuMzYNCkFjY2VwdDogdGV4dC9odG1sLGFwcGxpY2F0aW9uL3hodG1sK3htbCxhcHBsaWNhdGlvbi94bWw7cT0wLjksaW1hZ2UvYXZpZixpbWFnZS93ZWJwLGltYWdlL2FwbmcsKi8qO3E9MC44LGFwcGxpY2F0aW9uL3NpZ25lZC1leGNoYW5nZTt2PWIzO3E9MC43DQpTZWMtRmV0Y2gtU2l0ZTogbm9uZQ0KU2VjLUZldGNoLU1vZGU6IG5hdmlnYXRlDQpTZWMtRmV0Y2gtVXNlcjogPzENClNlYy1GZXRjaC1EZXN0OiBkb2N1bWVudA0KQWNjZXB0LUVuY29kaW5nOiBnemlwLCBkZWZsYXRlLCBicg0KQ29ubmVjdGlvbjogY2xvc2UNCkNvb2tpZTogc2VjdXJpdHk9aW1wb3NzaWJsZTsgUEhQU0VTU0lEPWM2MjQ2YzlkNWY4ZThiOGY5ZDM0MDU0OTM0Y2EzNmNlDQpSZWZlcmVyOiBodHRwOi8vMTI3LjAuMC4xOjQyODAvDQoNCg==",
+                                    "length": 757
+                                }
+                            ],
+                            "response": [
+                                {
+                                    "type": "DataSegment",
+                                    "data": "SFRUUC8xLjEgMjAwIE9LDQpEYXRlOiBXZWQsIDA1IEF1ZyAyMDI2IDEzOjMyOjIxIEdNVA0KU2VydmVyOiBBcGFjaGUvMi40LjY3IChEZWJpYW4pDQpYLVBvd2VyZWQtQnk6IFBIUC84LjUuNg0KRXhwaXJlczogVHVlLCAyMyBKdW4gMjAwOSAxMjowMDowMCBHTVQNCkNhY2hlLUNvbnRyb2w6IG5vLWNhY2hlLCBtdXN0LXJldmFsaWRhdGUNClByYWdtYTogbm8tY2FjaGUNClZhcnk6IEFjY2VwdC1FbmNvZGluZw0KQ29udGVudC1MZW5ndGg6IDEzNDINCkNvbm5lY3Rpb246IGNsb3NlDQpDb250ZW50LVR5cGU6IHRleHQvaHRtbDtjaGFyc2V0PXV0Zi04DQoNCjwhRE9DVFlQRSBodG1sPg0KDQo8aHRtbCBsYW5nPSJlbi1HQiI+DQoNCgk8aGVhZD4NCg0KCQk8bWV0YSBodHRwLWVxdWl2PSJDb250ZW50LVR5cGUiIGNvbnRlbnQ9InRleHQvaHRtbDsgY2hhcnNldD1VVEYtOCIgLz4NCg0KCQk8dGl0bGU+TG9naW4gOjogRGFtbiBWdWxuZXJhYmxlIFdlYiBBcHBsaWNhdGlvbiAoRFZXQSk8L3RpdGxlPg0KDQoJCTxs",
+                                    "length": 516
+                                },
+                                {
+                                    "type": "SnipSegment",
+                                    "length": 248
+                                },
+                                {
+                                    "type": "DataSegment",
+                                    "data": "PGRpdiBpZD0iY29udGVudCI+DQoNCgk=",
+                                    "length": 23
+                                },
+                                {
+                                    "type": "HighlightSegment",
+                                    "data": "PGZvcm0gYWN0aW9uPSJsb2dpbi5waHAiIG1ldGhvZD0icG9zdCI+",
+                                    "length": 39
+                                },
+                                {
+                                    "type": "DataSegment",
+                                    "data": "DQoNCgk8ZmllbGRzZXQ+",
+                                    "length": 15
+                                },
+                                {
+                                    "type": "SnipSegment",
+                                    "length": 147
+                                },
+                                {
+                                    "type": "DataSegment",
+                                    "data": "PC9sYWJlbD4g",
+                                    "length": 9
+                                },
+                                {
+                                    "type": "HighlightSegment",
+                                    "data": "PGlucHV0IHR5cGU9InBhc3N3b3JkIiBjbGFzcz0ibG9naW5JbnB1dCIgQVVUT0NPTVBMRVRFPSJvZmYiIHNpemU9IjIwIiBuYW1lPSJwYXNzd29yZCI+",
+                                    "length": 87
+                                },
+                                {
+                                    "type": "DataSegment",
+                                    "data": "PGJyIC8+",
+                                    "length": 6
+                                },
+                                {
+                                    "type": "SnipSegment",
+                                    "length": 568
+                                }
+                            ],
+                            "was_redirect_followed": false,
+                            "request_time": "1785936742858"
+                        }
+                    }
+                ],
+                "internal_data": "eyJmbGFncyI6MCwidmFyaWFudCI6MCwiaXNzdWVfZGV0YWlsc19tYXAiOnsiMTIiOiJodHRwOi8vMTI3LjAuMC4xOjQyODAvbG9naW4ucGhwIiwiMzAiOiJwYXNzd29yZCJ9fQ=="
+            }
+        },
+        {
+            "id": "5",
+            "type": "issue_found",
+            "issue": {
+                "name": "Path-relative style sheet import",
+                "type_index": 2097960,
+                "serial_number": "5765801789359767552",
+                "origin": "http://127.0.0.1:4280",
+                "path": "/login.php",
+                "severity": "info",
+                "confidence": "firm",
+                "description": "The application may be vulnerable to path-relative style sheet import (PRSSI) attacks. The first four conditions for an exploitable vulnerability are present (see issue background):<ol><li>The original response contains a path-relative style sheet import (see response 1).</li><li>When superfluous path-like data is placed into the URL following the original filename (see request 2), the application's response still contains a path-relative style sheet import (see response 2).</li><li>Response 2 can be made to render in a browser's quirks mode. Although the page contains a modern doctype directive, the response does not prevent itself from being framed. An attacker can frame the response within a page that they control, to force it to be rendered in quirks mode. (Note that this technique is IE-specific and due to P3P restrictions might sometimes limit the impact of a successful attack.)</li><li>When the path-relative style sheet import in response 2 is requested (see request 3) the application returns something other than the CSS response that was supposed to be imported (see response 3).</li></ol>It was not verified whether condition 5 holds (see issue background), and you should manually investigate whether it is possible to manipulate some text within response 3, to enable full exploitation of this issue.",
+                "issue_background": "<p>Path-relative style sheet import vulnerabilities arise when the following conditions hold:</p>\n<ol>\n<li>A response contains a style sheet import that uses a path-relative URL (for example, the page at \"/original-path/file.php\" might import \"styles/main.css\").</li><li>When handling requests, the application or platform tolerates superfluous path-like data following the original filename in the URL (for example, \"/original-path/file.php/extra-junk/\"). When superfluous data is added to the original URL, the application's response still contains a path-relative stylesheet import.</li><li>The response in condition 2 can be made to render in a browser's quirks mode, either because it has a missing or old doctype directive, or because it allows itself to be framed by a page under an attacker's control.</li>\n<li>When a browser requests the style sheet that is imported in the response from the modified URL (using the URL \"/original-path/file.php/extra-junk/styles/main.css\"), the application returns something other than the CSS response that was supposed to be imported. Given the behavior described in condition 2, this will typically be the same response that was originally returned in condition 1.</li><li>An attacker has a means of manipulating some text within the response in condition 4, for example because the application stores and displays some past input, or echoes some text within the current URL.</li></ol>\n<p>Given the above conditions, an attacker can execute CSS injection within the browser of the target user. The attacker can construct a URL that causes the victim's browser to import as CSS a different URL than normal, containing text that the attacker can manipulate.</p>\n<p>Being able to inject arbitrary CSS into the victim's browser may enable various attacks, including:</p>\n<ul>\n  <li>Executing arbitrary JavaScript using IE's expression() function.</li><li>Using CSS selectors to read parts of the HTML source, which may include sensitive data such as anti-CSRF tokens.</li>\n<li>Capturing any sensitive data within the URL query string by making a further style sheet import to a URL on the attacker's domain, and monitoring the incoming Referer header.</li></ul>",
+                "remediation_background": "<p>The root cause of the vulnerability can be resolved by not using path-relative URLs in style sheet imports. Aside from this, attacks can also be prevented by implementing all of the following defensive measures: </p>\n<ul><li>Setting the HTTP response header \"X-Frame-Options: deny\" in all responses. One method that an attacker can use to make a page render in quirks mode is to frame it within their own page that is rendered in quirks mode. Setting this header prevents the page from being framed.</li><li>Setting a modern doctype (e.g. \"&lt;!doctype html&gt;\") in all HTML responses. This prevents the page from being rendered in quirks mode (unless it is being framed, as described above).</li>\n<li>Setting the HTTP response header \"X-Content-Type-Options: nosniff\" in all responses. This prevents the browser from processing a non-CSS response as CSS, even if another page loads the response via a style sheet import.</li></ul>",
+                "caption": "/login.php",
+                "evidence": [
+                    {
+                        "type": "FirstOrderEvidence",
+                        "detail": {
+                            "band_flags": [
+                                "in_band"
+                            ]
+                        },
+                        "request_response": {
+                            "url": "http://127.0.0.1:4280/login.php",
+                            "request": [
+                                {
+                                    "type": "DataSegment",
+                                    "data": "R0VUIC9sb2dpbi5waHAgSFRUUC8xLjENCkhvc3Q6IDEyNy4wLjAuMTo0MjgwDQpDYWNoZS1Db250cm9sOiBtYXgtYWdlPTANClNlYy1DaC1VYTogIkdvb2dsZSBDaHJvbWUiO3Y9IjE0NiIsICJOb3Q9QT9CcmFuZCI7dj0iOCIsICJDaHJvbWl1bSI7dj0iMTQ2Ig0KU2VjLUNoLVVhLU1vYmlsZTogPzANClNlYy1DaC1VYS1QbGF0Zm9ybTogIkxpbnV4Ig0KQWNjZXB0LUxhbmd1YWdlOiBlbi1VUztxPTAuOSxlbjtxPTAuOA0KVXNlci1BZ2VudDogTW96aWxsYS81LjAgKFgxMTsgTGludXggeDg2XzY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTQ2LjAuMC4wIFNhZmFyaS81MzcuMzYNCkFjY2VwdDogdGV4dC9odG1sLGFwcGxpY2F0aW9uL3hodG1sK3htbCxhcHBsaWNhdGlvbi94bWw7cT0wLjksaW1hZ2UvYXZpZixpbWFnZS93ZWJwLGltYWdlL2FwbmcsKi8qO3E9MC44LGFwcGxpY2F0aW9uL3NpZ25lZC1leGNoYW5nZTt2PWIzO3E9MC43DQpTZWMtRmV0Y2gtU2l0ZTogbm9uZQ0KU2VjLUZldGNoLU1vZGU6IG5hdmlnYXRlDQpTZWMtRmV0Y2gtVXNlcjogPzENClNlYy1GZXRjaC1EZXN0OiBkb2N1bWVudA0KQWNjZXB0LUVuY29kaW5nOiBnemlwLCBkZWZsYXRlLCBicg0KQ29ubmVjdGlvbjogY2xvc2UNCkNvb2tpZTogc2VjdXJpdHk9aW1wb3NzaWJsZTsgUEhQU0VTU0lEPWQ0M2QwMjExNzE4MTNmOGVlM2E1MWU5NThkYjJmYWI3DQpSZWZlcmVyOiBodHRwOi8vMTI3LjAuMC4xOjQyODAvDQoNCg==",
+                                    "length": 757
+                                }
+                            ],
+                            "response": [
+                                {
+                                    "type": "DataSegment",
+                                    "data": "SFRUUC8xLjEgMjAwIE9LDQpEYXRlOiBXZWQsIDA1IEF1ZyAyMDI2IDEzOjMyOjIyIEdNVA0KU2VydmVyOiBBcGFjaGUvMi40LjY3IChEZWJpYW4pDQpYLVBvd2VyZWQtQnk6IFBIUC84LjUuNg0KRXhwaXJlczogVHVlLCAyMyBKdW4gMjAwOSAxMjowMDowMCBHTVQNCkNhY2hlLUNvbnRyb2w6IG5vLWNhY2hlLCBtdXN0LXJldmFsaWRhdGUNClByYWdtYTogbm8tY2FjaGUNClZhcnk6IEFjY2VwdC1FbmNvZGluZw0KQ29udGVudC1MZW5ndGg6IDEzNDINCkNvbm5lY3Rpb246IGNsb3NlDQpDb250ZW50LVR5cGU6IHRleHQvaHRtbDtjaGFyc2V0PXV0Zi04DQoNCjwhRE9DVFlQRSBodG1sPg0KDQo8aHRtbCBsYW5nPSJlbi1HQiI+DQoNCgk8aGVhZD4NCg0KCQk8bWV0YSBodHRwLWVxdWl2PSJDb250ZW50LVR5cGUiIGNvbnRlbnQ9InRleHQvaHRtbDsgY2hhcnNldD1VVEYtOCIgLz4NCg0KCQk8dGl0bGU+TG9naW4gOjogRGFtbiBWdWxuZXJhYmxlIFdlYiBBcHBsaWNhdGlvbiAoRFZXQSk8L3RpdGxlPg0KDQoJCQ==",
+                                    "length": 514
+                                },
+                                {
+                                    "type": "HighlightSegment",
+                                    "data": "PGxpbmsgcmVsPSJzdHlsZXNoZWV0IiB0eXBlPSJ0ZXh0L2NzcyIgaHJlZj0iZHZ3YS9jc3MvbG9naW4uY3NzIiAvPg==",
+                                    "length": 67
+                                },
+                                {
+                                    "type": "DataSegment",
+                                    "data": "DQoNCgk8L2hlYWQ+",
+                                    "length": 12
+                                },
+                                {
+                                    "type": "SnipSegment",
+                                    "length": 1065
+                                }
+                            ],
+                            "was_redirect_followed": false,
+                            "request_time": "1785936748268"
+                        }
+                    },
+                    {
+                        "type": "FirstOrderEvidence",
+                        "detail": {
+                            "band_flags": [
+                                "in_band"
+                            ]
+                        },
+                        "request_response": {
+                            "url": "http://127.0.0.1:4280/login.php/u26oo3/",
+                            "request": [
+                                {
+                                    "type": "DataSegment",
+                                    "data": "R0VUIC9sb2dpbi5waHA=",
+                                    "length": 14
+                                },
+                                {
+                                    "type": "HighlightSegment",
+                                    "data": "L3UyNm9vMy8=",
+                                    "length": 8
+                                },
+                                {
+                                    "type": "DataSegment",
+                                    "data": "IEhUVFAvMS4xDQpIb3N0OiAxMjcuMC4wLjE6NDI4MA0KQ2FjaGUtQ29udHJvbDogbWF4LWFnZT0wDQpTZWMtQ2gtVWE6ICJHb29nbGUgQ2hyb21lIjt2PSIxNDYiLCAiTm90PUE/QnJhbmQiO3Y9IjgiLCAiQ2hyb21pdW0iO3Y9IjE0NiINClNlYy1DaC1VYS1Nb2JpbGU6ID8wDQpTZWMtQ2gtVWEtUGxhdGZvcm06ICJMaW51eCINCkFjY2VwdC1MYW5ndWFnZTogZW4tVVM7cT0wLjksZW47cT0wLjgNClVzZXItQWdlbnQ6IE1vemlsbGEvNS4wIChYMTE7IExpbnV4IHg4Nl82NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzE0Ni4wLjAuMCBTYWZhcmkvNTM3LjM2DQpBY2NlcHQ6IHRleHQvaHRtbCxhcHBsaWNhdGlvbi94aHRtbCt4bWwsYXBwbGljYXRpb24veG1sO3E9MC45LGltYWdlL2F2aWYsaW1hZ2Uvd2VicCxpbWFnZS9hcG5nLCovKjtxPTAuOCxhcHBsaWNhdGlvbi9zaWduZWQtZXhjaGFuZ2U7dj1iMztxPTAuNw0KU2VjLUZldGNoLVNpdGU6IG5vbmUNClNlYy1GZXRjaC1Nb2RlOiBuYXZpZ2F0ZQ0KU2VjLUZldGNoLVVzZXI6ID8xDQpTZWMtRmV0Y2gtRGVzdDogZG9jdW1lbnQNCkFjY2VwdC1FbmNvZGluZzogZ3ppcCwgZGVmbGF0ZSwgYnINCkNvbm5lY3Rpb246IGNsb3NlDQpDb29raWU6IHNlY3VyaXR5PWltcG9zc2libGU7IFBIUFNFU1NJRD04Y2UzMTQwYzc5NDgzNzVlZTcwYTBiNjBlZmMxZTZiNg0KUmVmZXJlcjogaHR0cDovLzEyNy4wLjAuMTo0MjgwLw0KDQo=",
+                                    "length": 743
+                                }
+                            ],
+                            "response": [
+                                {
+                                    "type": "DataSegment",
+                                    "data": "SFRUUC8xLjEgMjAwIE9LDQpEYXRlOiBXZWQsIDA1IEF1ZyAyMDI2IDEzOjMyOjI4IEdNVA0KU2VydmVyOiBBcGFjaGUvMi40LjY3IChEZWJpYW4pDQpYLVBvd2VyZWQtQnk6IFBIUC84LjUuNg0KRXhwaXJlczogVHVlLCAyMyBKdW4gMjAwOSAxMjowMDowMCBHTVQNCkNhY2hlLUNvbnRyb2w6IG5vLWNhY2hlLCBtdXN0LXJldmFsaWRhdGUNClByYWdtYTogbm8tY2FjaGUNClZhcnk6IEFjY2VwdC1FbmNvZGluZw0KQ29udGVudC1MZW5ndGg6IDEzNDINCkNvbm5lY3Rpb246IGNsb3NlDQpDb250ZW50LVR5cGU6IHRleHQvaHRtbDtjaGFyc2V0PXV0Zi04DQoNCjwhRE9DVFlQRSBodG1sPg0KDQo8aHRtbCBsYW5nPSJlbi1HQiI+DQoNCgk8aGVhZD4NCg0KCQk8bWV0YSBodHRwLWVxdWl2PSJDb250ZW50LVR5cGUiIGNvbnRlbnQ9InRleHQvaHRtbDsgY2hhcnNldD1VVEYtOCIgLz4NCg0KCQk8dGl0bGU+TG9naW4gOjogRGFtbiBWdWxuZXJhYmxlIFdlYiBBcHBsaWNhdGlvbiAoRFZXQSk8L3RpdGxlPg0KDQoJCQ==",
+                                    "length": 514
+                                },
+                                {
+                                    "type": "HighlightSegment",
+                                    "data": "PGxpbmsgcmVsPSJzdHlsZXNoZWV0IiB0eXBlPSJ0ZXh0L2NzcyIgaHJlZj0iZHZ3YS9jc3MvbG9naW4uY3NzIiAvPg==",
+                                    "length": 67
+                                },
+                                {
+                                    "type": "DataSegment",
+                                    "data": "DQoNCgk8L2hlYWQ+",
+                                    "length": 12
+                                },
+                                {
+                                    "type": "SnipSegment",
+                                    "length": 1065
+                                }
+                            ],
+                            "was_redirect_followed": false,
+                            "request_time": "1785936748257"
+                        }
+                    },
+                    {
+                        "type": "FirstOrderEvidence",
+                        "detail": {
+                            "band_flags": [
+                                "in_band"
+                            ]
+                        },
+                        "request_response": {
+                            "url": "http://127.0.0.1:4280/login.php/u26oo3/dvwa/css/login.css",
+                            "request": [
+                                {
+                                    "type": "DataSegment",
+                                    "data": "R0VUIA==",
+                                    "length": 4
+                                },
+                                {
+                                    "type": "HighlightSegment",
+                                    "data": "L2xvZ2luLnBocC91MjZvbzMvZHZ3YS9jc3MvbG9naW4uY3Nz",
+                                    "length": 36
+                                },
+                                {
+                                    "type": "DataSegment",
+                                    "data": "IEhUVFAvMS4xDQpIb3N0OiAxMjcuMC4wLjE6NDI4MA0KQ2FjaGUtQ29udHJvbDogbWF4LWFnZT0wDQpTZWMtQ2gtVWE6ICJHb29nbGUgQ2hyb21lIjt2PSIxNDYiLCAiTm90PUE/QnJhbmQiO3Y9IjgiLCAiQ2hyb21pdW0iO3Y9IjE0NiINClNlYy1DaC1VYS1Nb2JpbGU6ID8wDQpTZWMtQ2gtVWEtUGxhdGZvcm06ICJMaW51eCINCkFjY2VwdC1MYW5ndWFnZTogZW4tVVM7cT0wLjksZW47cT0wLjgNClVzZXItQWdlbnQ6IE1vemlsbGEvNS4wIChYMTE7IExpbnV4IHg4Nl82NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzE0Ni4wLjAuMCBTYWZhcmkvNTM3LjM2DQpBY2NlcHQ6IHRleHQvaHRtbCxhcHBsaWNhdGlvbi94aHRtbCt4bWwsYXBwbGljYXRpb24veG1sO3E9MC45LGltYWdlL2F2aWYsaW1hZ2Uvd2VicCxpbWFnZS9hcG5nLCovKjtxPTAuOCxhcHBsaWNhdGlvbi9zaWduZWQtZXhjaGFuZ2U7dj1iMztxPTAuNw0KU2VjLUZldGNoLVNpdGU6IG5vbmUNClNlYy1GZXRjaC1Nb2RlOiBuYXZpZ2F0ZQ0KU2VjLUZldGNoLVVzZXI6ID8xDQpTZWMtRmV0Y2gtRGVzdDogZG9jdW1lbnQNCkFjY2VwdC1FbmNvZGluZzogZ3ppcCwgZGVmbGF0ZSwgYnINCkNvbm5lY3Rpb246IGNsb3NlDQpDb29raWU6IHNlY3VyaXR5PWltcG9zc2libGU7IFBIUFNFU1NJRD1mNmI2NDdlM2JjNTc5N2M0NzIzNTcxMmMzMjI2NmZhMw0KUmVmZXJlcjogaHR0cDovLzEyNy4wLjAuMTo0MjgwLw0KDQo=",
+                                    "length": 743
+                                }
+                            ],
+                            "response": [
+                                {
+                                    "type": "DataSegment",
+                                    "data": "SFRUUC8xLjEgMjAwIE9LDQpEYXRlOiBXZWQsIDA1IEF1ZyAyMDI2IDEzOjMyOjI4IEdNVA0KU2VydmVyOiBBcGFjaGUvMi40LjY3IChEZWJpYW4pDQpYLVBvd2VyZWQtQnk6IFBIUC84LjUuNg0KRXhwaXJlczogVHVlLCAyMyBKdW4gMjAwOSAxMjowMDowMCBHTVQNCkNhY2hlLUNvbnRyb2w6IG5vLWNhY2hlLCBtdXN0LXJldmFsaWRhdGUNClByYWdtYTogbm8tY2FjaGUNClZhcnk6IEFjY2VwdC1FbmNvZGluZw0KQ29udGVudC1MZW5ndGg6IDEzNDINCkNvbm5lY3Rpb246IGNsb3NlDQpDb250ZW50LVR5cGU6IHRleHQvaHRtbDtjaGFyc2V0PXV0Zi04DQoNCjwhRE9DVFlQRSBodG1sPg0KDQo8aHRtbCBsYW5nPSJlbi1HQiI+DQoNCgk8aGVhZD4NCg0KCQk8bWV0YSBodHRwLWVxdWl2PSJDb250ZW50LVR5cGUiIGNvbnRlbnQ9InRleHQvaHRtbDsgY2hhcnNldD1VVEYtOCIgLz4NCg0KCQk8dGl0bGU+TG9naW4gOjogRGFtbiBWdWxuZXJhYmxlIFdlYiBBcHBsaWNhdGlvbiAoRFZXQSk8L3RpdGxlPg0KDQoJCTxs",
+                                    "length": 516
+                                },
+                                {
+                                    "type": "SnipSegment",
+                                    "length": 1142
+                                }
+                            ],
+                            "was_redirect_followed": false,
+                            "request_time": "1785936748267"
+                        }
+                    }
+                ],
+                "internal_data": "eyJmbGFncyI6MywidmFyaWFudCI6MCwiaXNzdWVfZGV0YWlsc19tYXAiOnt9fQ=="
+            }
+        },
+        {
+            "id": "6",
+            "type": "issue_found",
+            "issue": {
+                "name": "Cross-site request forgery",
+                "type_index": 2098944,
+                "serial_number": "5072769455613850624",
+                "origin": "http://127.0.0.1:4280",
+                "path": "/login.php",
+                "severity": "info",
+                "confidence": "tentative",
+                "description": "The request appears to be vulnerable to cross-site request forgery (CSRF) attacks against unauthenticated functionality. This is unlikely to constitute a security vulnerability in its own right, however it may facilitate exploitation of other vulnerabilities affecting application users.<br><br>The original request contains parameters that look like they may be anti-CSRF tokens, and the request fails if these are removed. However the request is successful if these parameters are assigned empty values.",
+                "issue_background": "<p>Cross-site request forgery (CSRF) vulnerabilities may arise when applications rely solely on HTTP cookies to identify the user that has issued a particular request. Because browsers automatically add cookies to requests regardless of their origin, it may be possible for an attacker to create a malicious web site that forges a cross-domain request to the vulnerable application. For a request to be vulnerable to CSRF, the following conditions must hold:</p>\n<ul>\n<li>The request can be issued cross-domain, for example using an HTML form. If the request contains non-standard headers or body content, then it may only be issuable from a page that originated on the same domain.</li>\n<li>The application relies solely on HTTP cookies or Basic Authentication to identify the user that issued the request. If the application places session-related tokens elsewhere within the request, then it may not be vulnerable.</li>\n<li>The request performs some privileged action within the application, which modifies the application's state based on the identity of the issuing user.</li><li>The attacker can determine all the parameters required to construct a request that performs the action. If the request contains any values that the attacker cannot determine or predict, then it is not vulnerable.</li></ul>",
+                "remediation_background": "<p>The most effective way to protect against CSRF vulnerabilities is to include within relevant requests an additional token that is not transmitted in a cookie: for example, a parameter in a hidden form field. This additional token should contain sufficient entropy, and be generated using a cryptographic random number generator, such that it is not feasible for an attacker to determine or predict the value of any token that was issued to another user. The token should be associated with the user's session, and the application should validate that the correct token is received before performing any action resulting from the request.</p>\n<p>An alternative approach, which may be easier to implement, is to validate that Host and Referer headers in relevant requests are both present and contain the same domain name. However, this approach is somewhat less robust: historically, quirks in browsers and plugins have often enabled attackers to forge cross-domain requests that manipulate these headers to bypass such defenses. </p>",
+                "caption": "/login.php",
+                "evidence": [
+                    {
+                        "type": "DiffableEvidence",
+                        "first_evidence": {
+                            "type": "FirstOrderEvidence",
+                            "detail": {
+                                "band_flags": [
+                                    "in_band"
+                                ]
+                            },
+                            "request_response": {
+                                "url": "http://127.0.0.1:4280/login.php",
+                                "request": [
+                                    {
+                                        "type": "DataSegment",
+                                        "data": "UE9TVCAvbG9naW4ucGhwIEhUVFAvMS4xDQpIb3N0OiAxMjcuMC4wLjE6NDI4MA0KQ2FjaGUtQ29udHJvbDogbWF4LWFnZT0wDQpTZWMtQ2gtVWE6ICJHb29nbGUgQ2hyb21lIjt2PSIxNDYiLCAiTm90PUE/QnJhbmQiO3Y9IjgiLCAiQ2hyb21pdW0iO3Y9IjE0NiINClNlYy1DaC1VYS1Nb2JpbGU6ID8wDQpTZWMtQ2gtVWEtUGxhdGZvcm06ICJMaW51eCINCkFjY2VwdC1MYW5ndWFnZTogZW4tVVM7cT0wLjksZW47cT0wLjgNClVzZXItQWdlbnQ6IE1vemlsbGEvNS4wIChYMTE7IExpbnV4IHg4Nl82NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzE0Ni4wLjAuMCBTYWZhcmkvNTM3LjM2DQpBY2NlcHQ6IHRleHQvaHRtbCxhcHBsaWNhdGlvbi94aHRtbCt4bWwsYXBwbGljYXRpb24veG1sO3E9MC45LGltYWdlL2F2aWYsaW1hZ2Uvd2VicCxpbWFnZS9hcG5nLCovKjtxPTAuOCxhcHBsaWNhdGlvbi9zaWduZWQtZXhjaGFuZ2U7dj1iMztxPTAuNw0KU2VjLUZldGNoLVNpdGU6IG5vbmUNClNlYy1GZXRjaC1Nb2RlOiBuYXZpZ2F0ZQ0KU2VjLUZldGNoLVVzZXI6ID8xDQpTZWMtRmV0Y2gtRGVzdDogZG9jdW1lbnQNCkFjY2VwdC1FbmNvZGluZzogZ3ppcCwgZGVmbGF0ZSwgYnINCkNvbm5lY3Rpb246IGNsb3NlDQpSZWZlcmVyOiBodHRwOi8v",
+                                        "length": 666
+                                    },
+                                    {
+                                        "type": "HighlightSegment",
+                                        "data": "MTI3LjAuMC4x",
+                                        "length": 9
+                                    },
+                                    {
+                                        "type": "DataSegment",
+                                        "data": "OjQyODAvbG9naW4ucGhwDQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL3gtd3d3LWZvcm0tdXJsZW5jb2RlZA0KQ29udGVudC1MZW5ndGg6IDk3DQpDb29raWU6IHNlY3VyaXR5PWltcG9zc2libGU7IFBIUFNFU1NJRD04OGMyZGY3YThhNzZlMGY3YmQ1YWRkMjg1ZjcxYTk2ZQ0KDQp1c2VybmFtZT1xWUJuQ1JRdCZwYXNzd29yZD1sNFIlMjF0NGMlMjFSMCZMb2dpbj1Mb2dpbiZ1c2VyX3Rva2VuPQ==",
+                                        "length": 226
+                                    },
+                                    {
+                                        "type": "HighlightSegment",
+                                        "data": "ZDcxZTk3YmYzMDQ5MjE2ZTYyMTJjN2U1M2FkN2QyNDU=",
+                                        "length": 32
+                                    }
+                                ],
+                                "response": [
+                                    {
+                                        "type": "DataSegment",
+                                        "data": "SFRUUC8xLjEgMzAyIEZvdW5kDQpEYXRlOiBXZWQsIDA1IEF1ZyAyMDI2IDEzOjMyOjIzIEdNVA0KU2VydmVyOiBBcGFjaGUvMi40LjY3IChEZWJpYW4pDQpYLVBvd2VyZWQtQnk6IFBIUC84LjUuNg0KRXhwaXJlczogVGh1LCAxOSBOb3YgMTk4MSAwODo1MjowMCBHTVQNCkNhY2hlLUNvbnRyb2w6IG5vLXN0b3JlLCBuby1jYWNoZSwgbXVzdC1yZXZhbGlkYXRlDQpQcmFnbWE6IG5vLWNhY2hlDQpTZXQtQ29va2llOiBQSFBTRVNTSUQ9ZTk5ZTI4MWQ1MmZhOWU2ZDI0OGNiZDlkMTQwYTA1Njc7IGV4cGlyZXM9VGh1LCAwNiBBdWcgMjAyNiAxMzozMjoyMyBHTVQ7IE1heC1BZ2U9ODY0MDA7IHBhdGg9LzsgZG9tYWluPTEyNy4wLjAuMTsgSHR0cE9ubHk7IFNhbWVTaXRlPVN0cmljdA0KTG9jYXRpb246IGxvZ2luLnBocA0KQ29udGVudC1MZW5ndGg6IDANCkNvbm5lY3Rpb246IGNsb3NlDQpDb250ZW50LVR5cGU6IHRleHQvaHRtbDsgY2hhcnNldD1VVEYtOA0KDQo=",
+                                        "length": 488
+                                    }
+                                ],
+                                "was_redirect_followed": false,
+                                "request_time": "1785936752741"
+                            }
+                        },
+                        "second_evidence": {
+                            "type": "FirstOrderEvidence",
+                            "detail": {
+                                "band_flags": [
+                                    "in_band"
+                                ]
+                            },
+                            "request_response": {
+                                "url": "http://127.0.0.1:4280/login.php",
+                                "request": [
+                                    {
+                                        "type": "DataSegment",
+                                        "data": "UE9TVCAvbG9naW4ucGhwIEhUVFAvMS4xDQpIb3N0OiAxMjcuMC4wLjE6NDI4MA0KQ2FjaGUtQ29udHJvbDogbWF4LWFnZT0wDQpTZWMtQ2gtVWE6ICJHb29nbGUgQ2hyb21lIjt2PSIxNDYiLCAiTm90PUE/QnJhbmQiO3Y9IjgiLCAiQ2hyb21pdW0iO3Y9IjE0NiINClNlYy1DaC1VYS1Nb2JpbGU6ID8wDQpTZWMtQ2gtVWEtUGxhdGZvcm06ICJMaW51eCINCkFjY2VwdC1MYW5ndWFnZTogZW4tVVM7cT0wLjksZW47cT0wLjgNClVzZXItQWdlbnQ6IE1vemlsbGEvNS4wIChYMTE7IExpbnV4IHg4Nl82NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzE0Ni4wLjAuMCBTYWZhcmkvNTM3LjM2DQpBY2NlcHQ6IHRleHQvaHRtbCxhcHBsaWNhdGlvbi94aHRtbCt4bWwsYXBwbGljYXRpb24veG1sO3E9MC45LGltYWdlL2F2aWYsaW1hZ2Uvd2VicCxpbWFnZS9hcG5nLCovKjtxPTAuOCxhcHBsaWNhdGlvbi9zaWduZWQtZXhjaGFuZ2U7dj1iMztxPTAuNw0KU2VjLUZldGNoLVNpdGU6IG5vbmUNClNlYy1GZXRjaC1Nb2RlOiBuYXZpZ2F0ZQ0KU2VjLUZldGNoLVVzZXI6ID8xDQpTZWMtRmV0Y2gtRGVzdDogZG9jdW1lbnQNCkFjY2VwdC1FbmNvZGluZzogZ3ppcCwgZGVmbGF0ZSwgYnINCkNvbm5lY3Rpb246IGNsb3NlDQpSZWZlcmVyOiBodHRwOi8v",
+                                        "length": 666
+                                    },
+                                    {
+                                        "type": "HighlightSegment",
+                                        "data": "d3VyZGkuY29t",
+                                        "length": 9
+                                    },
+                                    {
+                                        "type": "DataSegment",
+                                        "data": "OjQyODAvbG9naW4ucGhwDQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL3gtd3d3LWZvcm0tdXJsZW5jb2RlZA0KQ29udGVudC1MZW5ndGg6IDk3DQpDb29raWU6IHNlY3VyaXR5PWltcG9zc2libGU7IFBIUFNFU1NJRD04OGMyZGY3YThhNzZlMGY3YmQ1YWRkMjg1ZjcxYTk2ZQ0KDQp1c2VybmFtZT1xWUJuQ1JRdCZwYXNzd29yZD1sNFIlMjF0NGMlMjFSMCZMb2dpbj1Mb2dpbiZ1c2VyX3Rva2VuPWQ3MWU5N2JmMzA0OTIxNmU2MjEyYzdlNTNhZDdkMjQ1",
+                                        "length": 258
+                                    }
+                                ],
+                                "response": [
+                                    {
+                                        "type": "DataSegment",
+                                        "data": "SFRUUC8xLjEgMzAyIEZvdW5kDQpEYXRlOiBXZWQsIDA1IEF1ZyAyMDI2IDEzOjMyOjMyIEdNVA0KU2VydmVyOiBBcGFjaGUvMi40LjY3IChEZWJpYW4pDQpYLVBvd2VyZWQtQnk6IFBIUC84LjUuNg0KRXhwaXJlczogVGh1LCAxOSBOb3YgMTk4MSAwODo1MjowMCBHTVQNCkNhY2hlLUNvbnRyb2w6IG5vLXN0b3JlLCBuby1jYWNoZSwgbXVzdC1yZXZhbGlkYXRlDQpQcmFnbWE6IG5vLWNhY2hlDQpTZXQtQ29va2llOiBQSFBTRVNTSUQ9YjNhZjNiZTFiOTI2MzRmOWQ3ZmEwNGE4MTY3YzExN2U7IGV4cGlyZXM9VGh1LCAwNiBBdWcgMjAyNiAxMzozMjozMiBHTVQ7IE1heC1BZ2U9ODY0MDA7IHBhdGg9LzsgZG9tYWluPTEyNy4wLjAuMTsgSHR0cE9ubHk7IFNhbWVTaXRlPVN0cmljdA0KTG9jYXRpb246IGxvZ2luLnBocA0KQ29udGVudC1MZW5ndGg6IDANCkNvbm5lY3Rpb246IGNsb3NlDQpDb250ZW50LVR5cGU6IHRleHQvaHRtbDsgY2hhcnNldD1VVEYtOA0KDQo=",
+                                        "length": 488
+                                    }
+                                ],
+                                "was_redirect_followed": false,
+                                "request_time": "1785936752747"
+                            }
+                        }
+                    }
+                ],
+                "internal_data": "eyJmbGFncyI6MSwidmFyaWFudCI6MSwiaXNzdWVfZGV0YWlsc19tYXAiOnt9fQ=="
+            }
+        }
+    ],
+    "task_id": "3",
+    "scan_status": "succeeded",
+    "message": "",
+    "error_code": 0
+}

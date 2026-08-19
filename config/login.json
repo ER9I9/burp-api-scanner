@@ -1,0 +1,9 @@
+{
+    "username": "admin",
+    "password": "password",
+    "authentication_status_check": {
+        "url": "http://127.0.0.1:4280/index.php",
+        "confirmation_text": "Logout",
+        "matcher": "contains"
+    }
+}
